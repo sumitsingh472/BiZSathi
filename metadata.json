@@ -1,0 +1,6 @@
+{
+  "name": "BizSaathi",
+  "description": "Manage Your Business. Grow Your Future. Complete small business management SaaS for Indian salons, clinics, repair shops, cafes, coaching centres, and retail stores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
